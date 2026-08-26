@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<pedido><!-- Raiz -->
+    <cliente><!-- Hijo -->
+        <nombre>Cesar Hernandez</nombre><!-- Texto -->
+        <direccion><!-- Texto -->
+            <calle>4a Calle 16-42</calle><!-- Texto -->
+            <zona>3</zona><!-- Texto -->
+            <ciudad>Escuintla</ciudad><!-- Texto -->
+            <codigo_postal>05001</codigo_postal><!-- Texto -->
+        </direccion>
+    </cliente>
+    <fecha_pedido>2026-03-12</fecha_pedido><!-- Hijo -->
+    <productos><!-- Hijo -->
+        <producto><!-- Texto -->
+            <nombre>Cemento</nombre><!-- Texto -->
+            <cantidad>5</cantidad><!-- Texto -->
+            <codigo>CEM-425</codigo><!-- Texto -->
+            <precio>82.50</precio><!-- Texto -->
+            <peso>42.5 kg</peso><!-- Texto -->
+        </producto>
+        <producto>
+            <nombre>Tubo PVC</nombre><!-- Texto -->
+            <cantidad>10</cantidad><!-- Texto -->
+            <codigo>PVC-050</codigo><!-- Texto -->
+            <precio>18.90</precio><!-- Texto -->
+            <diametro>0.5 pulgadas</diametro><!-- Texto -->
+        </producto>
+        <producto>
+            <nombre>Taladro</nombre><!-- Texto -->
+            <cantidad>1</cantidad><!-- Texto -->
+            <codigo>TAL-E500</codigo><!-- Texto -->
+            <precio>650.00</precio><!-- Texto -->
+            <potencia>500 W</potencia><!-- Texto -->
+            <alimentacion>eléctrica</alimentacion><!-- Texto -->
+        </producto>
+    </productos>
+    <entrega><!-- Hijo -->
+        <tipo>Entrega a domicilio</tipo><!-- Texto -->
+        <fecha>2026-03-14</fecha><!-- Texto -->
+    </entrega>
+</pedido>

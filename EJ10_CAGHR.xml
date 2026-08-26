@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<pedido><!-- Raiz -->
+    <cliente><!-- Hijo -->
+        <nombre>Cesar Hernandez</nombre><!-- Texto -->
+        <direccion_entrega><!-- Texto -->
+            <calle>3a Avenida 7-55</calle><!-- Texto -->
+            <zona>2</zona><!-- Texto -->
+            <ciudad>Mixco</ciudad><!-- Texto -->
+            <codigo_postal>01057</codigo_postal><!-- Texto -->
+        </direccion_entrega>
+    </cliente>
+    <fecha_pedido>2026-07-18</fecha_pedido><!-- Hijo -->
+    <direccion_facturacion><!-- Hijo -->
+        <calle>8a Calle 10-22</calle><!-- Texto -->
+        <zona>1</zona><!-- Texto -->
+        <ciudad>Mixco</ciudad><!-- Texto -->
+        <codigo_postal>01057</codigo_postal><!-- Texto -->
+    </direccion_facturacion>
+    <entrega><!-- Hijo -->
+        <horario>Durante la mañana</horario><!-- Texto -->
+    </entrega>
+    <productos><!-- Hijo -->
+        <producto><!-- Texto -->
+            <nombre>Refrigeradora</nombre><!-- Texto -->
+            <cantidad>1</cantidad><!-- Texto -->
+            <codigo>REF-140G</codigo><!-- Texto -->
+            <precio>4850.00</precio><!-- Texto -->
+            <capacidad>14 pies cúbicos</capacidad><!-- Texto -->
+            <color>gris</color><!-- Texto -->
+        </producto>
+        <producto>
+            <nombre>Microondas</nombre><!-- Texto -->
+            <cantidad>1</cantidad><!-- Texto -->
+            <codigo>MIC-1000</codigo><!-- Texto -->
+            <precio>950.00</precio><!-- Texto -->
+            <potencia>1000 W</potencia><!-- Texto -->
+            <color>negro</color><!-- Texto -->
+        </producto>
+    </productos>
+</pedido>

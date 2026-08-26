@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<triangulos><!-- Raiz -->
+    <triangulo base="7" altura="5"/><!-- Hijo -->
+    <triangulo base="2" altura="6"/><!-- Hijo -->
+    <triangulo base="3" altura="3"/><!-- Hijo -->
+    <triangulo base="4" altura="8"/><!-- Hijo -->
+    <triangulo base="5" altura="10"/><!-- Hijo -->
+    <triangulo base="6" altura="4"/><!-- Hijo -->
+    <triangulo base="8" altura="7"/><!-- Hijo -->
+    <triangulo base="9" altura="6"/><!-- Hijo -->
+    <triangulo base="10" altura="5"/><!-- Hijo -->
+</triangulos>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<pedido><!-- Raiz -->
+    <cliente><!-- Hijo -->
+        <nombre>Cesar Hernandez</nombre><!-- Texto -->
+        <direccion_entrega><!-- Texto -->
+            <calle>20 Calle 5-60</calle><!-- Texto -->
+            <zona>10</zona><!-- Texto -->
+            <ciudad>Guatemala</ciudad><!-- Texto -->
+            <codigo_postal>01010</codigo_postal><!-- Texto -->
+        </direccion_entrega><!-- Texto -->
+    </cliente>
+    <fecha_pedido>2026-06-02</fecha_pedido><!-- Hijo -->
+    <direccion_facturacion><!-- Hijo -->
+        <calle>Avenida Petapa 35-10</calle><!-- Texto -->
+        <zona>12</zona><!-- Texto -->
+        <ciudad>Guatemala</ciudad><!-- Texto -->
+        <codigo_postal>01012</codigo_postal><!-- Texto -->
+    </direccion_facturacion>
+    <productos><!-- Hijo -->
+        <producto>
+            <nombre>Escritorio</nombre><!-- Texto -->
+            <cantidad>1</cantidad><!-- Texto -->
+            <codigo>ESC-440</codigo><!-- Texto -->
+            <precio>1250.00</precio><!-- Texto -->
+            <material>madera</material><!-- Texto -->
+            <color>café</color><!-- Texto -->
+        </producto>
+        <producto>
+            <nombre>Silla</nombre><!-- Texto -->
+            <cantidad>4</cantidad><!-- Texto -->
+            <codigo>SIL-220</codigo><!-- Texto -->
+            <precio>375.00</precio><!-- Texto -->
+            <material>metal y tela</material><!-- Texto -->
+            <color>negro</color>
+        </producto>
+    </productos>
+    <observaciones><!-- Hijo -->
+        <verificacion>Verificar que los muebles no tengan daños antes de enviarlos.</verificacion><!-- Texto -->
+    </observaciones>
+
+</pedido>

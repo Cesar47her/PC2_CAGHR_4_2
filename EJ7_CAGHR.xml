@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<pedido><!-- Raiz -->
+  <cliente><!-- Hijo -->
+    <nombre>Ana Lucía Pérez Ramírez</nombre><!-- Textos -->
+    <direccionFacturacion>6a Avenida 14-30, Zona 1, Quetzaltenango</direccionFacturacion><!-- Textos -->
+  </cliente>
+  <envio><!-- Hijo -->
+    <receptor>Cesar Hernandez</receptor><!-- Textos -->
+    <direccion>6a Avenida 14-30, Zona 1, Quetzaltenango</direccion><!-- Textos -->
+    <codigoPostal>09001</codigoPostal><!-- Textos -->
+    <servicio>Exprés</servicio><!-- Textos -->
+  </envio>
+  <items><!-- Hijo -->
+    <item><!-- Textos -->
+      <codigo>LIB-MAT-101</codigo><!-- Textos -->
+      <titulo>Libro Matemática Primero Básico</titulo><!-- Textos -->
+      <editorial>Educación Moderna</editorial><!-- Textos -->
+      <cantidad>3</cantidad><!-- Textos -->
+      <precioUnitario moneda="GTQ">125.00</precioUnitario><!-- Textos -->
+      <subtotal moneda="GTQ">375.00</subtotal><!-- Textos -->
+    </item>
+    <item><!-- Textos -->
+      <codigo>DIC-ESP-02</codigo><!-- Textos -->
+      <titulo>Diccionario de Español</titulo><!-- Textos -->
+      <editorial>Lengua Viva</editorial><!-- Textos -->
+      <cantidad>2</cantidad><!-- Textos -->
+      <precioUnitario moneda="GTQ">85.75</precioUnitario><!-- Textos -->
+      <subtotal moneda="GTQ">171.50</subtotal><!-- Textos -->
+    </item>
+  </items>
+  <total moneda="GTQ">546.50</total><!-- Hijo -->
+</pedido>

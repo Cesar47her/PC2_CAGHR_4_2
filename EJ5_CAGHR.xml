@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<numeros><!-- Raiz -->
+    <numero letra1="u" letra2="n" letra3="o">1</numero><!-- Hijo -->
+    <numero letra1="d" letra2="o" letra3="s">22</numero><!-- Hijo -->
+    <numero letra1="s" letra2="e" letra3="i" letra4="s">66666</numero><!-- Hijo -->
+    <numero clave="CLAVE">29</numero><!-- Hijo -->
+    <numero letra1="c" letra2="i" letra3="n" letra4="c" letra5="o">55555</numero><!-- Hijo -->
+    <numero letra1="s" letra2="e" letra3="i" letra4="s">666666</numero><!-- Hijo -->
+    <numero letra1="s" letra2="i" letra3="e" letra4="t" letra5="e">7777777</numero><!-- Hijo -->
+    <numero letra1="o" letra2="c" letra3="h" letra4="o">888888</numero><!-- Hijo -->
+    <numero letra1="n" letra2="u" letra3="e" letra4="v" letra5="e">999999</numero><!-- Hijo -->
+</numeros>

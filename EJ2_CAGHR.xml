@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<vehiculos><!-- Raiz -->
+    <terrestres><!-- Hijo -->
+        <vehiculo>bicicleta</vehiculo><!-- Texto -->
+        <vehiculo>coche</vehiculo><!-- Texto -->
+        <vehiculo>tractor</vehiculo><!-- Texto -->
+        <vehiculo>Motocicleta</vehiculo><!-- Texto -->
+    </terrestres>
+    <acuaticos><!-- Hijo -->
+        <vehiculo>canoa</vehiculo><!-- Texto -->
+        <vehiculo>SubMarino</vehiculo><!-- Texto -->
+        <vehiculo>Barco</vehiculo><!-- Texto -->
+    </acuaticos>
+    <aereos><!-- Hijo -->
+        <vehiculo>avioneta</vehiculo><!-- Texto -->
+        <vehiculo>helicoptero</vehiculo><!-- Texto -->
+        <vehiculo>avion</vehiculo><!-- Texto -->
+    </aereos>
+</vehiculos>

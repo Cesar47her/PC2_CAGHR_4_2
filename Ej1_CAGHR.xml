@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<frutas><!-- Raiz -->
+    <fruta><!-- Hijo -->
+        <nombre>cereza</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>naranja</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Manzana</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Plátano</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Banano</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Fresa</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Mango</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Uva</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Piña</nombre><!-- Texto -->
+    </fruta>
+    <fruta><!-- Hijo -->
+        <nombre>Sandía</nombre><!-- Texto -->
+    </fruta>
+</frutas>

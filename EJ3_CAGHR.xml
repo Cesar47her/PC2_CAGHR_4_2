@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<figuras><!-- Raiz -->
+    <figura tipo="plana"><!-- Hijo -->
+        <nombre>cuadrado</nombre><!-- Texto -->
+        <lados>4</lados><!-- Texto -->
+    </figura>
+    <figura tipo="plana"><!-- Hijo -->
+        <nombre>triángulo</nombre><!-- Texto -->
+        <lados>3</lados><!-- Texto -->
+    </figura>
+    <figura tipo="tridimensional"><!-- Hijo -->
+        <nombre>cubo</nombre><!-- Texto -->
+        <aristas>12</aristas><!-- Texto -->
+        <caras>6</caras><!-- Texto -->
+    </figura>
+    <figura tipo="plana"><!-- Hijo -->
+        <nombre>rectángulo</nombre><!-- Texto -->
+        <lados>4</lados><!-- Texto -->
+    </figura>
+    <figura tipo="plana"><!-- Hijo -->
+        <nombre>pentágono</nombre><!-- Texto -->
+        <lados>5</lados><!-- Texto -->
+    </figura>
+    <figura tipo="plana"><!-- Hijo -->
+        <nombre>hexágono</nombre><!-- Texto -->
+        <lados>6</lados><!-- Texto -->
+    </figura>
+    <figura tipo="plana"><!-- Hijo -->
+        <nombre>heptágono</nombre><!-- Texto -->
+        <lados>7</lados><!-- Texto -->
+    </figura>
+    <figura tipo="tridimensional"><!-- Hijo -->
+        <nombre>pirámide</nombre><!-- Texto -->
+        <aristas>8</aristas><!-- Texto -->
+        <caras>5</caras><!-- Texto -->
+    </figura>
+    <figura tipo="tridimensional"><!-- Hijo -->
+        <nombre>prisma</nombre><!-- Texto -->
+        <aristas>9</aristas><!-- Texto -->
+        <caras>6</caras><!-- Texto -->
+    </figura>
+</figuras>

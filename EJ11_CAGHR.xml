@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CAGHR -->
+<pedido><!-- Raiz -->
+    <cliente><!-- Hijo -->
+        <nombre>Cesar Hernandez</nombre><!-- Texto -->
+        <direccion_entrega><!-- Texto -->
+            <calle>Plaza de la Duquesa 12</calle><!-- Texto -->
+            <ciudad>Albacete</ciudad><!-- Texto -->
+            <codigo_postal>05020</codigo_postal><!-- Texto -->
+        </direccion_entrega>
+    </cliente>
+    <fecha_pedido>2011-09-15</fecha_pedido><!-- Hijo -->
+    <direccion_facturacion><!-- Hijo -->
+        <calle>General Ricardos 56</calle><!-- Texto -->
+        <ciudad>Madrid</ciudad><!-- Texto -->
+        <codigo_postal>28055</codigo_postal><!-- Texto -->
+    </direccion_facturacion>
+    <productos><!-- Hijo -->
+        <producto><!-- Texto -->
+            <nombre>Cortadora de césped</nombre><!-- Texto -->
+            <cantidad>1</cantidad><!-- Texto -->
+            <precio>148.95</precio><!-- Texto -->
+            <moneda>EUR</moneda><!-- Texto -->
+            <codigo>872-AA</codigo><!-- Texto -->
+            <tipo>eléctrica desconocida</tipo><!-- Texto -->
+        </producto>
+        <producto><!-- Texto -->
+            <nombre>Podadora</nombre><!-- Texto -->
+            <cantidad>3</cantidad><!-- Texto -->
+            <precio>7.98</precio><!-- Texto -->
+            <moneda>EUR</moneda><!-- Texto -->
+            <codigo>926-FH</codigo><!-- Texto -->
+        </producto>
+    </productos>
+    <entrega><!-- Hijo -->
+        <receptor>Cesar Hernandez</receptor><!-- Texto -->
+        <direccion><!-- Texto -->
+            <calle>Plaza de la Duquesa 12</calle><!-- Texto -->
+            <ciudad>Albacete</ciudad><!-- Texto -->
+            <codigo_postal>05020</codigo_postal><!-- Texto -->
+        </direccion>
+    </entrega>
+</pedido>
